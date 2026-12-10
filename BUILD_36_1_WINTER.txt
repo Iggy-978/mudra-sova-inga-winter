@@ -1,0 +1,1 @@
+Build 36.1: originalni Flow kadrovi, šumska pozadina, naslovnica bez rezanja, ulazni video, 15 ilustriranih kartica, četiri pisana računa dnevno, žir po zadatku, riznica i napredak. Zadržani postojeći ključevi napretka. Video zahtijeva lokalnu datoteku ili mrežu. Nije testirano na fizičkom uređaju.

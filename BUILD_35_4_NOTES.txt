@@ -1,0 +1,12 @@
+BUILD 35.4 — JEDAN FILMSKI SVIJET
+
+Ispravci prema testu:
+- Mudra karta koristi TOČNO odabranu referentnu ilustraciju Hrasta.
+- Slika se više ne reže po visini zbog širokog ekrana; prikazuje se u punom 3:2 filmskom kadru.
+- Na Danu 15 više nema duplog panela DAN 15/28 ni duple glavne ideje.
+- Interaktivni hotspotovi usklađeni su s ilustriranim gumbima i jednake su visine.
+- Završna scena 'Netko je danas posebno ponosan na tebe / Voli te tata' više nema zelenu CSS šumu.
+- Iza sove i pergamenta koristi se isti svijet Hrasta, zatamnjen i omekšan radi filmske čitljivosti.
+- Krijesnice ostaju aktivne u oba dijela.
+- Postojeća animacija leta sove, pada i odmotavanja pergamenta ostaje.
+- Nikin dio nije mijenjan.

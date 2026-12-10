@@ -1,0 +1,5 @@
+BUILD 30
+- Ispravljena JavaScript greška u renderScore(): nedostajući #totalScore više ne prekida pokretanje aplikacije.
+- Dodan izravni listener na gumb Završila sam današnju pustolovinu.
+- Završni pergament sada se može otvoriti i pri lokalnom file:// testiranju.
+- Cache promijenjen na Build 30.

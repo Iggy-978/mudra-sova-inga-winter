@@ -1,0 +1,5 @@
+BUILD 29 PROVJERA
+- Svi Ingini natpisi koriste DAN X umjesto ETAPA.
+- Gumb Završila sam izravno poziva završni pergament.
+- Engleski TTS bira engleski glas i čita vidljivu ključnu riječ te vidljivu rečenicu.
+- Cache promijenjen na Build 29.

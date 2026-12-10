@@ -1,0 +1,8 @@
+BUILD 27 – završni pergament
+
+- Dan 23 prikazuje: DAN 23 · JEDNINA I MNOŽINA.
+- Gumb završetka pouzdano otvara završni pergament.
+- Pergament dolijeće na ekran i prikazuje sjajni žir.
+- Mudra sova izgovara završnu poruku.
+- Prikazuje se: Netko je danas posebno ponosan na tebe... ❤️ Voli te tata.
+- Cache je promijenjen na Build 27.

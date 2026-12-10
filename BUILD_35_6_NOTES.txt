@@ -1,0 +1,5 @@
+Build 35.6 FIX
+- Ispravljen izlaz iz Mudre karte nakon avantura 15–28.
+- Dodan vidljiv gumb "Natrag na avanture".
+- Izlaz zatvara kartu i vraća Ingu na izbor avantura.
+- Promijenjena service-worker cache oznaka kako bi GitHub Pages povukao novi app.js/styles.css.

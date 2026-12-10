@@ -1,0 +1,7 @@
+BUILD 32
+- Filmski završetak za Ingu, dani 15–28
+- Pergament se odmotava 1,45 s
+- Ambijentalni šum šume i ptičji glasovi stvaraju se lokalno Web Audio API-jem
+- Mudra sova ne izgovara potpis
+- Potpis ❤️ Voli te tata. ispisuje se čitljivim rukopisom, ostaje 2 s i nestaje u krijesnicama
+- Cache: mudra-sova-build32-forest-signature

@@ -1,0 +1,9 @@
+BUILD 35.3 — ČISTA FILMSKA MUDRA KARTA
+- Uklonjeni dupli tekstovi i duple kartice preko ilustracije.
+- Filmska ilustracija sada nosi vizualni dio scene.
+- Interaktivne zone su nevidljive i nalaze se na stvarnim granama Hrasta.
+- Klik na granu otvara samo jedan mali filmski info-prozor.
+- Dinamički se prikazuju samo Dan, glavna ideja i sadržaj odabrane grane.
+- Animirane krijesnice i cinematic zoom ostaju.
+- Dani 15–28 podržani.
+- Nikin dio nije mijenjan.

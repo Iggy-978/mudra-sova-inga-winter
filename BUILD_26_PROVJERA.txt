@@ -1,0 +1,5 @@
+BUILD 26
+- Nakon klika na Završila sam današnju pustolovinu prikazuje se zaseban završni prozor.
+- Prikazuje: Netko je danas posebno ponosan na tebe... i Voli te tata.
+- TTS izgovara obje poruke.
+- Cache verzija promijenjena na build26.

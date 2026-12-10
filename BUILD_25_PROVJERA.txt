@@ -1,0 +1,7 @@
+BUILD 25
+- Inga: dodani dani 15-28
+- Ispravljen Dan 2 (plava svjetiljka)
+- Dinamičan prikaz 28 dana
+- Bedževi na 10, 14, 25 i 28 završenih dana
+- Završna poruka: Netko je danas posebno ponosan na tebe... Voli te tata.
+- Nikin dio nije mijenjan.

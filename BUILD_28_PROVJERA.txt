@@ -1,0 +1,9 @@
+BUILD 28 - ZAVRŠNI PERGAMENT ZA INGU, DANI 15-28
+
+- Završni gumb pouzdano otvara pergament.
+- Pergament dolijeće na ekran.
+- Zlatne čestice i 3D žir su prikazani.
+- TTS izgovara: Bravo Inga. Netko je danas posebno ponosan na tebe. Voli te tata.
+- Poruka na pergamentu: Netko je danas posebno ponosan na tebe... / ❤️ Voli te tata.
+- Gumb Nastavi sutra vraća na Akademiju.
+- Cache promijenjen na Build 28.

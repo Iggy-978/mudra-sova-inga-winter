@@ -1,0 +1,22 @@
+BUILD 35.5 — CINEMATIC CONTINUITY FIX
+
+1. Mudra karta:
+- koristi točno odabranu ilustraciju korisnika
+- cijela scena je fiksno 3:2, bez rastezanja ili cropanja
+- hotspotovi su ponovno izmjereni prema ilustriranim gumbima
+- hotspot za Prirodu više nije previsok
+- donja tri hotspota prate stvarnu visinu ilustriranih gumba
+- hover glow ostaje unutar nacrtanog gumba
+
+2. Završna filmska scena:
+- iza završetka je samo Hrast, bez hotspotova i Mudra-karta UI elemenata
+- Hrast ostaje jasno vidljiv kroz cijeli završetak
+- uklonjen je CSS-drawn scroll/forest kao glavni vizual
+- korištena je ilustrirana frame-by-frame sekvenca iz odobrenog storyborda:
+  sova dolijeće → ispušta pergament → pad → odmotavanje → poruka → rukopis → krijesnice
+- CSS služi samo za prijelaze i pozicioniranje, ne za crtanje pergamenta
+- 'Nastavi sutra' pojavljuje se tek nakon završetka filma
+
+3. Mudra karta otvara se kasnije, tako da ne prekida filmski završetak.
+
+Nikin dio nije mijenjan.
